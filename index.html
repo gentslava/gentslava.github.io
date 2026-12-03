@@ -3,15 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>gentslava — проекты</title>
-  <meta name="description" content="Открытые проекты gentslava: интеграция домофонов Дом.ру и Электронного города для Home Assistant и другие.">
+  <title>Домофон в Home Assistant — открытые проекты gentslava</title>
+  <meta name="description" content="Открытая интеграция домофонов Дом.ру и Электронного города для Home Assistant: звонок с домофона в реальном времени, видео и разговор с гостем, открытие двери.">
   <link rel="canonical" href="https://gentslava.github.io/">
+  <!-- Иконка и название сайта в поиске берутся только с корня хоста, не из подпапок проектов. -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" type="image/png" href="/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <meta name="theme-color" content="#0e1014">
+  <meta property="og:site_name" content="Домофон в Home Assistant">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Домофон в Home Assistant",
+    "alternateName": ["gentslava.github.io", "gentslava"],
+    "url": "https://gentslava.github.io/"
+  }
+  </script>
   <style>
     :root { color-scheme: light dark; --bg: #ffffff; --fg: #15171c; --dim: #5b6170; --link: #1f5fd6; }
     @media (prefers-color-scheme: dark) { :root { --bg: #0e1014; --fg: #e8eaf0; --dim: #9aa1b2; --link: #7aa7ff; } }
     body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
     main { max-width: 640px; margin: 0 auto; padding: 48px 16px; }
-    h1 { font-size: 28px; margin: 0 0 24px; }
+    h1 { font-size: 28px; margin: 0 0 6px; }
+    .by { margin: 0 0 32px; color: var(--dim); }
     ul { list-style: none; padding: 0; margin: 0; }
     li { margin: 0 0 20px; }
     a { color: var(--link); font-weight: 600; }
@@ -21,7 +37,8 @@
 </head>
 <body>
   <main>
-    <h1>Проекты gentslava</h1>
+    <h1>Домофон в Home Assistant</h1>
+    <p class="by">Открытые проекты gentslava</p>
     <ul>
       <li>
         <a href="https://gentslava.github.io/elektronny-gorod/">Домофон Дом.ру и Электронного города в Home Assistant</a>
